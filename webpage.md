@@ -94,7 +94,7 @@ We are unlikely to respond to submissions where the candidate has not tailored t
 ### Computational Work Extraction: The Complexity of Catalysts
 *Atul Singh Arora, Shantanav Chakraborty, Alexandru Cojocaru, Sreyas Saminathan, Uttam Singh*
 
-<sub> Oct/Nov 2025 [ [arXiv](http://arxiv.org/abs/2609.40323) (to be updated) | [GitHub](https://atulsingharora.github.io/cat) (current version) | [Video](https://youtu.be/ol8lhs_AQ5o) ] </sub>  
+<sub> Oct/Nov 2026 [ [arXiv](http://arxiv.org/abs/2609.40323) (to be updated) | [GitHub](https://atulsingharora.github.io/cat) (current version) | [Video](https://youtu.be/ol8lhs_AQ5o) ] </sub>  
 <sub> 105 pages, 5 Figures </sub> 
 
 </summary>
