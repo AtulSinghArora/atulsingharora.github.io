@@ -57,8 +57,11 @@ We are unlikely to respond to submissions where the candidate has not tailored t
 -->
 
 ### Recent
+* Dec 15, 2026. (Scheduled) *Talk.* Pre-conference [workshop](https://akshaybansal14.github.io/quantum-workshop/) as part of FSTTCS 2025, IIT Delhi. 
+* Oct 2 to Nov 26, 2026. *Programme Committee.* Served on the programme committee for *QIP 2027*. 
 * Nov 18, 2026. *Presentation release.* [Computational Work Extraction: The Complexity of Catalysts (YouTube)](https://youtu.be/ol8lhs_AQ5o)
 * Nov 3, 2026. *GitHub release.* Added new results to the following draft; new version on [GitHub](https://atulsingharora.github.io/cat).
+* Oct 7, 2026. *Talk.* Presented our ongoing work at our NQM SPAARQ proposal kick-off workshop. IISc Bangalore.[Participants](https://github.com/user-attachments/assets/e301f6e4-2f6e-4fd6-8e5d-bd2bbfe9d568), [Slides](https://1drv.ms/b/c/0d339dad8c88fb9a/IQBcLUgNh2RLR71RI1LLVBYHAUxrIfLCKFC7S75wx5rPHuM?e=GiYQdf).
 * Sep 30, 2026. *arXiv release.* [Computational Work Extraction: The Complexity of Catalysts (arXiv)](http://arxiv.org/abs/2609.40323)
 * Mar 28, 2026. *NQM (National Quantum Mission) proposal accepted.* Two of our joint proposal (one led by IIT Madras and one by IISc) were approved for funding. Our part for the former, was jointly written with Shantanav Chakraborty (IIIT) and the latter with him, Uttam Singh, and Siddhartha Das. 
 * Dec 18, 2025. *ANRF-ARG (Advanced Research Grant) proposal accepted.* Our proposal titled "Classical control of untrusted quantum devices" has been recommended for funding. It was co-written with Venkata Koppula, IIT Delhi and Uttam Singh, IIIT Hyderabad. 
@@ -75,6 +78,14 @@ We are unlikely to respond to submissions where the candidate has not tailored t
 * Dec 2024. Started a faculty position at the [Centre of Quantum Science and Technology (CQST)](https://cqst.iiit.ac.in), at *IIIT Hyderabad*.
 * Sep 24–Oct 4, 2024. *Research Stay.* Hosted by Andrea Coladangelo. *University of Washington, Seattle.*
 * Oct 27–30, 2024. *Presented at FOCS 2024.* A computational test of quantum contextuality, and even simpler proofs of quantumness. *Chicago.*
+
+## Mentoring
+
+* *PhD student.* Sep 2026. Shema Nourine. (ongoing)
+* *Master's thesis.* 2025-26. Aryaman Kolhe. *How to analyse stateful device independent adversaries* (co-supervision with Uttam Singh) (finalising)
+* *Master's thesis.* 2025-26. Sreyas Saminathan. *Computational work extraction* (co-supervision with Uttam Singh)
+* *Summer Intern.* Summer 2026. Dhruv Dua. 3rd year, BS-MS Dual Degree (Physics), IISER Bhopal. *Unpredictable coin flipping*
+* *Summer Intern.* Summer 2026. Rishikesh Singh. 3rd year, BS-MS Dual Degree (Mathematics), IISER Mohali. *How to analyse stateful device independent adversaries*
 
 ## Teaching
 
