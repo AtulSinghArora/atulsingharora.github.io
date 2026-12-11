@@ -79,7 +79,7 @@ We are unlikely to respond to submissions where the candidate has not tailored t
 * Sep 24–Oct 4, 2024. *Research Stay.* Hosted by Andrea Coladangelo. *University of Washington, Seattle.*
 * Oct 27–30, 2024. *Presented at FOCS 2024.* A computational test of quantum contextuality, and even simpler proofs of quantumness. *Chicago.*
 
-## Mentoring
+### Mentoring
 
 * *PhD student.* Sep 2026. Shema Nourine. (ongoing)
 * *Master's thesis.* 2025-26. Aryaman Kolhe. *How to analyse stateful device independent adversaries* (co-supervision with Uttam Singh) (finalising)
