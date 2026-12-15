@@ -57,7 +57,8 @@ We are unlikely to respond to submissions where the candidate has not tailored t
 -->
 
 ### Recent
-* Dec 15, 2026. (Scheduled) *Talk.* Pre-conference [workshop](https://akshaybansal14.github.io/quantum-workshop/) as part of FSTTCS 2025, IIT Delhi. 
+* Dec 15, 2026. *arXiv release.* [How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols](https://arxiv.org/abs/2612.22955)
+* Dec 15, 2026. *Invited Talk.* Pre-conference [workshop](https://akshaybansal14.github.io/quantum-workshop/) as part of [FSTTCS 2025](https://fmindia.cmi.ac.in/fsttcs2026-local/venue.html), IIT Delhi. 
 * Oct 2 to Nov 26, 2026. *Programme Committee.* Served on the programme committee for *QIP 2027*. 
 * Nov 18, 2026. *Presentation release.* [Computational Work Extraction: The Complexity of Catalysts (YouTube)](https://youtu.be/ol8lhs_AQ5o)
 * Nov 3, 2026. *GitHub release.* Added new results to the following draft; new version on [GitHub](https://atulsingharora.github.io/cat).
@@ -98,6 +99,21 @@ We are unlikely to respond to submissions where the candidate has not tailored t
 | Spring Term (Jan to mid May) 2025 | [Quantum Aspects of Cryptography](https://github.com/donkeyDocs/donkeyDocs.github.io/tree/master/_#quantum-aspects-of-cryptography-winterspring-2025) | This course starts by quickly reviewing the basics of quantum information, and modern (classical) cryptography. It then covers various exciting topics in quantum cryptography—many of which have only recently been discovered. Last time, we looked at non-locality (entanglement, Bell’s theorem), certified deletion, uncloneable  encryption (in the random oracle model), Haar measures, commitments from pseudorandom states, cryptography using assumptions potentially weaker than P≠NP, self-testing and verification. This barely scratches the surface and subsequent iterations of the course are likely to have a different selection of topics. The exams in this course do not have a strict upper limit on the time, and students are allowed to carry one piece of paper with handwritten notes. Assessments focus on testing understanding as opposed to memory and other factors. |
 
 ## Research
+
+<details open>
+<summary>
+
+### How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols
+*Atul Singh Arora, Aryaman Manish Kolhe, Dominik Leichtle, Rishikesh Singh*
+
+<sub> Dec 2026 [ [arXiv](https://arxiv.org/abs/2612.22955) | [GitHub](https://atulsingharora.github.io/di-2pc) ] </sub>  
+<sub> 83 pages, 14 Figures </sub> 
+
+</summary>
+
+> Obtaining optimal device independent variants of many information-theoretically secure cryptographic primitives is still an open problem. A glaring example is weak coin flipping (WCF)---a central primitive in (information-theoretic) quantum cryptography. There is a drastic gap between the security of the best known device-*dependent* and the best known device-*independent* weak coin flipping (DI-WCF) protocols. This is likely due to a lack of a general framework to study the security of device-independent protocols. This paper contributes towards filling this gap by proposing a systematic approach to analysing *stateful adversaries*---adversaries that keep state across several rounds of classical interaction. We generalise algebraic techniques introduced in the study of compiled non-local games and show how they can be used to model and obtain concrete bounds for such adversaries by the means of NPA-like hierarchies of semi-definite programmes. We show the practicality of these techniques by analysing the protocols in [ASV24] and, also study new variants that previous techniques could not handle. We obtain complete security proofs (sound against *infinite* dimensional adversaries) establishing DI-WCF protocols with a bias of 0.300, which is lower (better) than the current best [SCA+11] (with bias 0.336) and matches (up to numerical precision) the bias reported by [ASV24] which was proved under certain continuity conjectures (and even so, only held for *finite* dimensional adversaries). As a corollary, our result also yields strong coin flipping (SCF) protocols with improved bias. These protocols rely on *prior self-testing* (initially used for DI-WCF) that we capture algebraically by introducing what we call *ghost operators*. Finally, we employ prior self-testing to obtain better device-independent XOR oblivious transfer protocols (reducing cheating probabilities from the previous best (0.964,0.992) [KST22] to (0.836,0.982)).
+
+</details>
 
 <details open>
 <summary>
