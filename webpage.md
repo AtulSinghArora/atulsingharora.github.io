@@ -100,7 +100,7 @@ We are unlikely to respond to submissions where the candidate has not tailored t
 
 ## Research
 
-<details open>
+<details>
 <summary>
 
 ### How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols
