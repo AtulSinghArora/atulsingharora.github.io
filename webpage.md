@@ -100,10 +100,12 @@ We are unlikely to respond to submissions where the candidate has not tailored t
 
 ## Research
 
+
 <details>
 <summary>
 
-### How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols
+### How to analyse stateful device independent adversaries: <br/>improved coin flipping and oblivious transfer protocols
+
 *Atul Singh Arora, Aryaman Manish Kolhe, Dominik Leichtle, Rishikesh Singh*
 
 <sub> Dec 2026 [ [arXiv](https://arxiv.org/abs/2612.22955) | [GitHub](https://atulsingharora.github.io/DI_2PC) ] </sub>  
