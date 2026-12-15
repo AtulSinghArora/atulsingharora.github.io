@@ -57,6 +57,13 @@ We are unlikely to respond to submissions where the candidate has not tailored t
 -->
 
 ### Recent
+* Dec 15, 2026. *arXiv release.* [How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols](https://arxiv.org/abs/2612.22955)
+* Dec 15, 2026. *Invited Talk.* Pre-conference [workshop](https://akshaybansal14.github.io/quantum-workshop/) as part of [FSTTCS 2025](https://fmindia.cmi.ac.in/fsttcs2026-local/venue.html), IIT Delhi. 
+* Oct 2 to Nov 26, 2026. *Programme Committee.* Served on the programme committee for *QIP 2027*. 
+* Nov 18, 2026. *Presentation release.* [Computational Work Extraction: The Complexity of Catalysts (YouTube)](https://youtu.be/ol8lhs_AQ5o)
+* Nov 3, 2026. *GitHub release.* Added new results to the following draft; new version on [GitHub](https://atulsingharora.github.io/cat).
+* Oct 7, 2026. *Talk.* Presented our ongoing work at our NQM SPAARQ proposal kick-off workshop. IISc Bangalore.[Participants](https://github.com/user-attachments/assets/e301f6e4-2f6e-4fd6-8e5d-bd2bbfe9d568), [Slides](https://1drv.ms/b/c/0d339dad8c88fb9a/IQBcLUgNh2RLR71RI1LLVBYHAUxrIfLCKFC7S75wx5rPHuM?e=GiYQdf).
+* Sep 30, 2026. *arXiv release.* [Computational Work Extraction: The Complexity of Catalysts (arXiv)](http://arxiv.org/abs/2609.40323)
 * Mar 28, 2026. *NQM (National Quantum Mission) proposal accepted.* Two of our joint proposal (one led by IIT Madras and one by IISc) were approved for funding. Our part for the former, was jointly written with Shantanav Chakraborty (IIIT) and the latter with him, Uttam Singh, and Siddhartha Das. 
 * Dec 18, 2025. *ANRF-ARG (Advanced Research Grant) proposal accepted.* Our proposal titled "Classical control of untrusted quantum devices" has been recommended for funding. It was co-written with Venkata Koppula, IIT Delhi and Uttam Singh, IIIT Hyderabad. 
 * Nov 26, 2025. *Published in TheoretiCS.* Protocols for Quantum Weak Coin Flipping. https://doi.org/10.46298/theoretics.25.26
@@ -73,6 +80,14 @@ We are unlikely to respond to submissions where the candidate has not tailored t
 * Sep 24–Oct 4, 2024. *Research Stay.* Hosted by Andrea Coladangelo. *University of Washington, Seattle.*
 * Oct 27–30, 2024. *Presented at FOCS 2024.* A computational test of quantum contextuality, and even simpler proofs of quantumness. *Chicago.*
 
+### Mentoring
+
+* *PhD student.* Sep 2026. Shema Nourine. (ongoing)
+* *Master's thesis.* 2025-26. Aryaman Kolhe. *How to analyse stateful device independent adversaries* (co-supervision with Uttam Singh) (finalising)
+* *Master's thesis.* 2025-26. Sreyas Saminathan. *Computational work extraction* (co-supervision with Uttam Singh)
+* *Summer Intern.* Summer 2026. Dhruv Dua. 3rd year, BS-MS Dual Degree (Physics), IISER Bhopal. *Unpredictable coin flipping*
+* *Summer Intern.* Summer 2026. Rishikesh Singh. 3rd year, BS-MS Dual Degree (Mathematics), IISER Mohali. *How to analyse stateful device independent adversaries*
+
 ## Teaching
 
 * I taught my very first course in 2025. This year, I taught an undergraduate course on Linear Algebra—my first experience with teaching a large class (~130 students). 
@@ -86,6 +101,49 @@ We are unlikely to respond to submissions where the candidate has not tailored t
 ## Research
 
 <details open>
+<summary>
+
+### How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols
+*Atul Singh Arora, Aryaman Manish Kolhe, Dominik Leichtle, Rishikesh Singh*
+
+<sub> Dec 2026 [ [arXiv](https://arxiv.org/abs/2612.22955) | [GitHub](https://atulsingharora.github.io/DI_2PC) ] </sub>  
+<sub> 83 pages, 14 Figures </sub> 
+
+</summary>
+
+> Obtaining optimal device independent variants of many information-theoretically secure cryptographic primitives is still an open problem. A glaring example is weak coin flipping (WCF)---a central primitive in (information-theoretic) quantum cryptography. There is a drastic gap between the security of the best known device-*dependent* and the best known device-*independent* weak coin flipping (DI-WCF) protocols. This is likely due to a lack of a general framework to study the security of device-independent protocols. This paper contributes towards filling this gap by proposing a systematic approach to analysing *stateful adversaries*---adversaries that keep state across several rounds of classical interaction. We generalise algebraic techniques introduced in the study of compiled non-local games and show how they can be used to model and obtain concrete bounds for such adversaries by the means of NPA-like hierarchies of semi-definite programmes. We show the practicality of these techniques by analysing the protocols in [ASV24] and, also study new variants that previous techniques could not handle. We obtain complete security proofs (sound against *infinite* dimensional adversaries) establishing DI-WCF protocols with a bias of 0.300, which is lower (better) than the current best [SCA+11] (with bias 0.336) and matches (up to numerical precision) the bias reported by [ASV24] which was proved under certain continuity conjectures (and even so, only held for *finite* dimensional adversaries). As a corollary, our result also yields strong coin flipping (SCF) protocols with improved bias. These protocols rely on *prior self-testing* (initially used for DI-WCF) that we capture algebraically by introducing what we call *ghost operators*. Finally, we employ prior self-testing to obtain better device-independent XOR oblivious transfer protocols (reducing cheating probabilities from the previous best (0.964,0.992) [KST22] to (0.836,0.982)).
+
+</details>
+
+<details open>
+<summary>
+
+### Computational Work Extraction: The Complexity of Catalysts
+*Atul Singh Arora, Shantanav Chakraborty, Alexandru Cojocaru, Sreyas Saminathan, Uttam Singh*
+
+<sub> Oct/Nov 2026 [ [arXiv](http://arxiv.org/abs/2609.40323) (to be updated) | [GitHub](https://atulsingharora.github.io/cat) (current version) | [Video](https://youtu.be/ol8lhs_AQ5o) ] </sub>  
+<sub> 105 pages, 5 Figures </sub> 
+
+</summary>
+
+> Thermodynamics has been repeatedly reshaped by improving how one models the capabilities of agents that extract work. 
+For an isolated quantum system, the maximal extractable work, the *ergotropy*, assumes that the agent can apply any unitary. However, achieving it can be computationally intractable. In this work we introduce and study *computational ergotropy*, restricting extraction to *polynomially-sized* uniform unitary circuits acting on the system alone. 
+
+> We show (near) maximal separations between computational ergotropy and ergotropy. We then uncover an important connection between ergotropy and the *complexity of catalytic computation*—computation where auxiliary qubits must be finally restored to their initial state. We first establish that there are problems that (i) can be solved efficiently with $\lambda$ catalysts; but
+(ii) cannot be solved by any efficient algorithm with $c\lambda$ catalysts, for any $c<1$.
+We show this by proving query lower bounds for *quantum-space bounded* algorithms. As a consequence, for computational ergotropy, catalysts prove to be surprisingly powerful—there is a (near) maximal separation in catalytic ergotropy when $c<1$ and $c\ge 1$.
+We extend these threshold results to the *thermalised catalysts* setting—the catalysts are thermalised instead of being pure—and again obtain a computational phase-transition behaviour as the number of catalyst qubits crosses the $\lambda/(1-h(T))$ threshold where $h$ captures the binary entropy associated with temperature $T$. 
+On the other hand, we show that catalysts (even allowing for approximate restoration) leave the information theoretic variant of ergotropy unchanged.
+
+> Furthermore, using catalysts, we introduce and instantiate a satisfactory notion of *pseudoergotropy*—analogous to pseudorandomness.
+
+> Finally, our work also sheds light on the classical aspect of the problem: we show that our results also hold for *classical ergotropy* and prove a *separation between quantum and classical* computational catalytic ergotropy.
+
+> Overall, these results point towards a theory of thermodynamics where computational complexity plays a fundamental role. 
+
+</details>
+
+<details>
 <summary>
 
 ### Cheat-penalised quantum weak coin-flipping
